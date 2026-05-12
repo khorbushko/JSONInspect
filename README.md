@@ -1,6 +1,20 @@
 # JSONInspector
 
+
+<br>
+
+<p align="left">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-5+-orange.svg">
+  <img alt="ICONKit-license" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="verions" src="https://img.shields.io/badge/version-1.0.0-purple">
+</p>
+
+🇺🇦
+
 A SwiftUI JSON inspector component for macOS and iOS. Parses arbitrary JSON into an interactive, searchable, and expandable tree view with syntax highlighting — designed for large payloads and IDE-like UX.
+
+
+![](blob/demo_jsoninspect.png)
 
 ## Features
 
@@ -32,7 +46,7 @@ Add to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/<your-org>/JSONInspector.git", from: "1.0.0")
+    .package(url: "https://github.com/khorbushko/JSONInspect", from: "1.0.0")
 ]
 ```
 
@@ -154,7 +168,7 @@ Sources/JSONInspector/
 
 ## Testing
 
-137 tests across 10 suites covering all logic components:
+Some tests across 10 suites covering all logic components:
 
 ```bash
 swift test
@@ -175,4 +189,17 @@ swift test
 
 ## License
 
-MIT
+[MIT licensed.](LICENSE)
+
+## Thanks to
+
+* [JSONViewer](https://github.com/varkrishna/JSONViewer) for Idea
+
+
+## Contact
+
+Have a question or an issue about `Antumbra`? Create an [issue](https://github.com/khorbushko/JSONInspect/issues)!
+
+If you would like to contribute - just create a pull request.
+
+<br>
