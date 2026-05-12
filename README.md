@@ -198,7 +198,7 @@ swift test
 
 ## Contact
 
-Have a question or an issue about `Antumbra`? Create an [issue](https://github.com/khorbushko/JSONInspect/issues)!
+Have a question or an issue about `JSONInspect`? Create an [issue](https://github.com/khorbushko/JSONInspect/issues)!
 
 If you would like to contribute - just create a pull request.
 
